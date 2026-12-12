@@ -7,4 +7,4 @@ if (!url || !key) {
   console.error('Missing Supabase keys. Check your Netlify environment variables.')
 }
 
-export const supabase = createClient(url, key)
+export const supabase = createClient(url || 'http://missing', key || 'missing')
